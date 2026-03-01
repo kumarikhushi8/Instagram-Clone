@@ -55,10 +55,11 @@ html, body {
 }
 
 .bottomnav{
-  height: 15vh;
+  height: 18vh;
   width: 100%;
   position: fixed;
   top: 10vh;
+  overflow-x: visible;
 }
 .box{
   height: 100%;
@@ -99,8 +100,9 @@ justify-content: start;
   height: 30px;
   width: 120px;
   border-radius: 25px;
-  background-color: #CD3675;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
   border: none;
+  cursor: pointer;
 }
 .bottomnav h1{
   padding-left: 10px;
@@ -112,11 +114,9 @@ justify-content: start;
   justify-content: start;
   gap: 20px;
   padding: 10px;
+  padding-right: 300px;
   overflow-x: auto;
   scrollbar-width: none;
-}
-.stories-container::-webkit-scrollbar {
-  display: none;
 }
 .circle{
   height: 60px;
@@ -126,11 +126,24 @@ justify-content: start;
   flex-shrink: 0;
   overflow: hidden;
 }
-.stories-container .circle img{
+.stories-container .circle{
   height: 60px;
   width: 60px;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  border-radius: 50%;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stories-container .circle img{
+  height: 54px;
+  width: 54px;
   border-radius: 50%;
   object-fit: cover;
+  border: 2px solid white;
 }
 .stories-container .stories-circle {
   display: flex;
@@ -140,6 +153,7 @@ justify-content: start;
 }
 .stories-container .stories-circle h5{
 font-weight: 500;
+white-space: nowrap;
 }
 .logo{
   display: flex;
@@ -270,12 +284,12 @@ background-color:#EAEAEA ;
   padding: 10px;
 }
 .feed-container{
-  height: calc(100vh - 25vh);
+  height: calc(100vh - 28vh);
   width: 100%;
   padding: 20px;
   overflow-y: auto;
   position: absolute;
-  top: 25vh;
+  top: 28vh;
   scrollbar-width: none;
 }
 .feed-container h1{
